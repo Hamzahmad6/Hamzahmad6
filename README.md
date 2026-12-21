@@ -1,6 +1,9 @@
-<h1 align="center">Hamza Ahmed</h1>
-<p align="center"><b>Data Analytics · Business Intelligence · Software Engineering</b><br>
-Computer Science @ Nile University · Cairo, Egypt</p>
+# Hamza Ahmed
+
+<p align="center">
+  <b>Data Analytics · Business Intelligence · Software Engineering</b><br>
+  Computer Science @ Nile University · Cairo, Egypt
+</p>
 
 <p align="center">
   <a href="https://hamzahmad6.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-1B2A49?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -27,7 +30,7 @@ I turn data into clear, decision-ready dashboards — and I can build the system
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[Airlines Intelligence Dashboard]([https://github.com/Hamzahmad6/Airlines-Intelligence-PowerBI](https://github.com/Hamzahmad6/Airlines-Intelligence))** | Diploma capstone: a 16-page Power BI report comparing airlines on routes, passenger reviews and safety, with 110+ DAX measures and a configurable Health Score | Power BI · DAX · Power Query · Star schema |
+| **[Airlines Intelligence Dashboard](https://github.com/Hamzahmad6/Airlines-Intelligence)** | Diploma capstone: a 16-page Power BI report comparing airlines on routes, passenger reviews and safety, with 110+ DAX measures and a configurable Health Score | Power BI · DAX · Power Query · Star schema |
 | **[Tateem Hayah](https://tateem-hayah.lovable.app/)** | Public vaccine-awareness platform built with the GSK Technology Team | Lovable · Claude · UI/UX |
 | **[Clinic Management System](https://github.com/Hamzahmad6/Clinic-System)** | Desktop app for patients, doctors and appointments with double-booking prevention | Java · JavaFX · MVC |
 | **[Library Management System](https://github.com/Hamzahmad6/LibrarySystemCPP)** | Console CRUD system with binary and text file persistence | C++ · OOP |
