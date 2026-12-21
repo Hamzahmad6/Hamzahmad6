@@ -253,7 +253,7 @@ A console-based game featuring:
 
 ## LET'S CONNECT
 
-Interested in learning, collaborating, and building meaningful projects. 
+Interested in learning, collaborating, and building meaningful projects.
 
 \<br>
 
