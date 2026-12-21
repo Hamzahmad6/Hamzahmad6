@@ -11,29 +11,38 @@ I turn data into clear, decision-ready insights — and I can build the systems 
 I'm a Computer Science student passionate about Data Analytics, Business Intelligence, and Software Engineering. My interests combine data-driven problem-solving, intelligent solutions, backend development, and building software that solves real-world problems.
 
 My journey includes enterprise experience, hands-on technical projects, professional development, and student leadership.
+
 <img src="https://img.shields.io/badge/02-18A999?style=flat-square" alt="02" /> EXPERIENCE
+<sub>Professional experience across business intelligence, data preparation, and software engineering.</sub>
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>IT Intern · GSK</h3>
+      <p><img src="https://img.shields.io/badge/01%20%E2%80%94%20GSK-18A999?style=flat-square" alt="Experience 01 — GSK" /></p>
+      <h3>IT Intern</h3>
+      <strong>GSK</strong><br />
       <img src="https://img.shields.io/badge/JUL%20%E2%80%93%20AUG%202026-1B2A49?style=flat-square" alt="July to August 2026" />
+      <br />
       <ul>
         <li>Prepared and transformed data using Power Query.</li>
         <li>Developed visuals for a Finance Power BI dashboard.</li>
         <li>Co-built <a href="https://tateem-hayah.lovable.app/">Tateem Hayah</a>, a public vaccine-awareness platform.</li>
       </ul>
-      <strong>Focus areas</strong><br />
+      <strong>CORE AREAS</strong><br />
       <code>Power Query</code> <code>Power BI</code> <code>Data Visualization</code>
     </td>
     <td width="50%" valign="top">
-      <h3>Software Engineering Intern · Alkan Telecom</h3>
+      <p><img src="https://img.shields.io/badge/02%20%E2%80%94%20ALKAN%20TELECOM-18A999?style=flat-square" alt="Experience 02 — Alkan Telecom" /></p>
+      <h3>Software Engineering Intern</h3>
+      <strong>Alkan Telecom</strong><br />
       <img src="https://img.shields.io/badge/JUL%20%E2%80%93%20AUG%202025-1B2A49?style=flat-square" alt="July to August 2025" />
+      <br />
       <ul>
         <li>Developed RESTful APIs using Java and Spring Boot.</li>
         <li>Used Oracle SQL for reporting workflows.</li>
         <li>Developed an NLP chatbot on IBM Cloud.</li>
       </ul>
-      <strong>Focus areas</strong><br />
+      <strong>CORE AREAS</strong><br />
       <code>Java</code> <code>Spring Boot</code> <code>Oracle SQL</code> <code>IBM Cloud</code>
     </td>
   </tr>
